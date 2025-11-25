@@ -107,3 +107,12 @@ void MainWindow::on_actionUndo_triggered()
     ui->textEdit->undo();
 }
 
+
+void MainWindow::on_actionAbout_triggered()
+{
+    QString about_text="Author : Sravani\n";
+    about_text +="Created : 25/11/2025\n";
+    about_text+="Notepad";
+    QMessageBox::about(this,"about notepad",about_text);
+
+}
